@@ -1,0 +1,202 @@
+1:"$Sreact.fragment"
+6:I[91743,[],""]
+:HL["/landing-testing/_next/static/media/26d4368bf94c0ec4-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/landing-testing/_next/static/media/4d4390ad40da8458-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/landing-testing/_next/static/media/ecf214fa27985eea-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/landing-testing/_next/static/css/2427cef93f6af3ef.css","style"]
+2:T1471,[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Yaguaretech",
+    "legalName": "Yaguaretech S.A.S.",
+    "description": "Software a medida para PyMEs latinoamericanas. Nacimos en Misiones, en el NEA argentino, y trabajamos en Argentina y Paraguay.",
+    "url": "https://yaguaretech.net",
+    "logo": "https://yaguaretech.net/brand/isotipo-fill-brand.png",
+    "image": "https://yaguaretech.net/images/og-image.jpg",
+    "foundingDate": "2024",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "",
+      "addressLocality": "Posadas",
+      "addressRegion": "Misiones",
+      "postalCode": "3300",
+      "addressCountry": "AR"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "",
+      "contactType": "customer service",
+      "email": "contact@yaguaretech.net",
+      "availableLanguage": [
+        "Spanish",
+        "English",
+        "Portuguese"
+      ]
+    },
+    "sameAs": [
+      "https://linkedin.com/company/yaguaretech",
+      "https://www.instagram.com/yaguaretech.arg/"
+    ],
+    "serviceArea": {
+      "@type": "GeoCircle",
+      "geoMidpoint": {
+        "@type": "GeoCoordinates",
+        "latitude": -27.3667,
+        "longitude": -55.8833
+      },
+      "geoRadius": "1000000"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Argentina"
+    },
+    "priceRange": "$$",
+    "currenciesAccepted": "ARS, USD",
+    "paymentAccepted": "Credit Card, Bank Transfer, PayPal"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Yaguaretech",
+    "url": "https://yaguaretech.net",
+    "description": "Software a medida para PyMEs latinoamericanas. Nacimos en Misiones, en el NEA argentino, y trabajamos en Argentina y Paraguay.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Yaguaretech",
+      "logo": "https://yaguaretech.net/brand/isotipo-fill-brand.png"
+    },
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": {
+        "@type": "EntryPoint",
+        "urlTemplate": "https://yaguaretech.net/search?q={search_term_string}"
+      },
+      "query-input": "required name=search_term_string"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Software Development Services",
+    "description": "Professional software development services including web applications, mobile apps, and custom software solutions.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Yaguaretech",
+      "url": "https://yaguaretech.net"
+    },
+    "serviceType": "Software Development",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Argentina"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Software Development Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Web Development",
+            "description": "Modern web applications using React, Next.js, and TypeScript"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Mobile App Development",
+            "description": "Cross-platform mobile applications for iOS and Android"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Custom Software Solutions",
+            "description": "Tailored software solutions for specific business needs"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "API Development",
+            "description": "RESTful APIs and microservices architecture"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://yaguaretech.net"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What services does Yaguaretech offer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yaguaretech offers professional software development services including web applications, mobile apps, custom software solutions, API development, and software consulting."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What technologies does Yaguaretech use?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We use modern technologies including React, Next.js, TypeScript, Node.js, and various cloud platforms to deliver high-quality software solutions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Yaguaretech work with international clients?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, Yaguaretech works with clients across NEA Argentina (Misiones, Corrientes, Chaco, Formosa) and internationally, providing services in Spanish, English, and Portuguese."
+        }
+      }
+    ]
+  }
+]0:{"P":null,"b":"fiMV-uLYRXc_1apqhlRjF","p":"/landing-testing","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/landing-testing/_next/static/css/2427cef93f6af3ef.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"es","children":[["$","head",null,{"children":["$","script",null,{"type":"application/ld+json","className":"$undefined","dangerouslySetInnerHTML":{"__html":"$2"}}]}],"$L3"]}]]}],{"children":["__PAGE__","$L4",{},null,false]},null,false],"$L5",false]],"m":"$undefined","G":["$6",[]],"s":false,"S":true}
+7:I[6557,["105","static/chunks/5a553094-8e8f70bdb5c79625.js","872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","594","static/chunks/594-f790a2b9c484ecbe.js","245","static/chunks/245-44ef85e0a03cf68b.js","177","static/chunks/app/layout-7de026a86cace3a7.js"],"LanguageProvider"]
+8:I[74266,["105","static/chunks/5a553094-8e8f70bdb5c79625.js","872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","594","static/chunks/594-f790a2b9c484ecbe.js","245","static/chunks/245-44ef85e0a03cf68b.js","177","static/chunks/app/layout-7de026a86cace3a7.js"],"WebVitals"]
+9:I[42606,["105","static/chunks/5a553094-8e8f70bdb5c79625.js","872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","594","static/chunks/594-f790a2b9c484ecbe.js","245","static/chunks/245-44ef85e0a03cf68b.js","177","static/chunks/app/layout-7de026a86cace3a7.js"],"SkipLink"]
+a:I[7274,["105","static/chunks/5a553094-8e8f70bdb5c79625.js","872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","594","static/chunks/594-f790a2b9c484ecbe.js","245","static/chunks/245-44ef85e0a03cf68b.js","177","static/chunks/app/layout-7de026a86cace3a7.js"],"Header"]
+b:I[60669,[],""]
+c:I[91017,[],""]
+d:I[41872,["105","static/chunks/5a553094-8e8f70bdb5c79625.js","872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","594","static/chunks/594-f790a2b9c484ecbe.js","245","static/chunks/245-44ef85e0a03cf68b.js","177","static/chunks/app/layout-7de026a86cace3a7.js"],""]
+e:I[58890,["105","static/chunks/5a553094-8e8f70bdb5c79625.js","872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","594","static/chunks/594-f790a2b9c484ecbe.js","245","static/chunks/245-44ef85e0a03cf68b.js","177","static/chunks/app/layout-7de026a86cace3a7.js"],"Footer"]
+f:I[56744,["105","static/chunks/5a553094-8e8f70bdb5c79625.js","872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","594","static/chunks/594-f790a2b9c484ecbe.js","245","static/chunks/245-44ef85e0a03cf68b.js","177","static/chunks/app/layout-7de026a86cace3a7.js"],"ScrollToTop"]
+10:I[57916,["872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","432","static/chunks/432-c7080249cfd1f517.js","245","static/chunks/245-44ef85e0a03cf68b.js","974","static/chunks/app/page-967d7abd6374c221.js"],"HeroSection"]
+11:I[4449,["872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","432","static/chunks/432-c7080249cfd1f517.js","245","static/chunks/245-44ef85e0a03cf68b.js","974","static/chunks/app/page-967d7abd6374c221.js"],"PainsSection"]
+12:I[22377,["872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","432","static/chunks/432-c7080249cfd1f517.js","245","static/chunks/245-44ef85e0a03cf68b.js","974","static/chunks/app/page-967d7abd6374c221.js"],"ProcessSection"]
+13:I[4472,["872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","432","static/chunks/432-c7080249cfd1f517.js","245","static/chunks/245-44ef85e0a03cf68b.js","974","static/chunks/app/page-967d7abd6374c221.js"],"FeaturedCaseSection"]
+14:I[70731,["872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","432","static/chunks/432-c7080249cfd1f517.js","245","static/chunks/245-44ef85e0a03cf68b.js","974","static/chunks/app/page-967d7abd6374c221.js"],"OriginSection"]
+15:I[17076,["872","static/chunks/872-49a62c311228bb71.js","364","static/chunks/364-df98616f49bf59fb.js","432","static/chunks/432-c7080249cfd1f517.js","245","static/chunks/245-44ef85e0a03cf68b.js","974","static/chunks/app/page-967d7abd6374c221.js"],"ContactSection"]
+16:I[67232,[],"OutletBoundary"]
+18:I[58009,[],"AsyncMetadataOutlet"]
+1a:I[67232,[],"ViewportBoundary"]
+1c:I[67232,[],"MetadataBoundary"]
+1d:"$Sreact.suspense"
+3:["$","body",null,{"className":"__variable_d4f546 __variable_19c176 __variable_ddaaf6 antialiased layout_layout__fTdr7","children":["$","$L7",null,{"defaultLanguage":"es","children":[null,["$","$L8",null,{}],["$","$L9",null,{}],["$","$La",null,{}],["$","main",null,{"id":"main","className":"flex-1","children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","html",null,{"lang":"es","children":[["$","head",null,{"children":[["$","title",null,{"children":"404 | Yaguaretech"}],["$","meta",null,{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","body",null,{"style":{"margin":0,"padding":0,"minHeight":"100vh","display":"flex","alignItems":"center","justifyContent":"center","backgroundColor":"#0d1f14","fontFamily":"'IBM Plex Sans', system-ui, sans-serif"},"children":["$","div",null,{"style":{"maxWidth":"480px","padding":"40px 24px"},"children":[["$","img",null,{"src":"/landing-testing/brand/elenco/jaguar-sorprendido.png","alt":"","aria-hidden":"true","style":{"width":"140px","height":"auto","imageRendering":"pixelated","margin":"0 0 1.5rem 0"}}],["$","p",null,{"style":{"fontSize":"0.65rem","fontFamily":"'JetBrains Mono', monospace","letterSpacing":"0.2em","textTransform":"uppercase","color":"#e28a3f","margin":"0 0 1.5rem 0"},"children":"— Error"}],["$","h1",null,{"style":{"fontSize":"5rem","fontWeight":"700","lineHeight":1,"margin":"0 0 1rem 0","color":"#d5e2db","fontFamily":"'Chillax', system-ui, sans-serif"},"children":"404"}],["$","h2",null,{"style":{"fontSize":"1.5rem","fontWeight":"600","margin":"0 0 1rem 0","color":"#d5e2db","fontFamily":"'Chillax', system-ui, sans-serif"},"children":"Página no encontrada"}],["$","p",null,{"style":{"color":"rgba(213, 226, 219, 0.72)","margin":"0 0 2.5rem 0","lineHeight":"1.6","fontSize":"0.95rem"},"children":"Lo sentimos, la página que buscás no existe o ha sido movida."}],["$","div",null,{"style":{"borderTop":"1px solid #3c4f44","paddingTop":"2rem"},"children":["$","$Ld",null,{"href":"/","style":{"display":"inline-flex","alignItems":"center","padding":"12px 28px","backgroundColor":"#e28a3f","color":"#0d1f14","textDecoration":"none","fontWeight":"600","fontSize":"0.9rem","letterSpacing":"0.01em"},"children":"Volver al inicio"}]}]]}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{"socialLinks":[{"platform":"linkedin","url":"https://linkedin.com/company/yaguaretech","label":"Yaguaretech en LinkedIn","icon":"Linkedin"},{"platform":"instagram","url":"https://www.instagram.com/yaguaretech.arg/","label":"Yaguaretech en Instagram (@yaguaretech.arg)","icon":"Instagram"}],"quickLinks":[{"label":"navigation.services","href":"#problemas"},{"label":"navigation.process","href":"#como-trabajamos"},{"label":"navigation.cases","href":"#caso"},{"label":"navigation.about","href":"#nosotros"},{"label":"navigation.cta","href":"#contact"}]}],["$","$Lf",null,{}]]}]}]
+4:["$","$1","c",{"children":[[["$","section","hero",{"id":"hero","className":"relative py-0 md:py-0 lg:py-0","aria-label":"$undefined","aria-labelledby":"$undefined","role":"region","data-testid":"hero-section","children":["$","$L10",null,{}]}],["$","section","problemas",{"id":"problemas","className":"py-12 md:py-16 lg:py-20","aria-label":"$undefined","aria-labelledby":"pains-title","role":"$undefined","data-testid":"pains-section","children":["$","$L11",null,{}]}],["$","section","como-trabajamos",{"id":"como-trabajamos","className":"py-12 md:py-16 lg:py-20 bg-bg-card","aria-label":"$undefined","aria-labelledby":"process-title","role":"$undefined","data-testid":"process-section","children":["$","$L12",null,{}]}],["$","section","caso",{"id":"caso","className":"py-12 md:py-16 lg:py-20","aria-label":"$undefined","aria-labelledby":"case-title","role":"$undefined","data-testid":"featured-case-section","children":["$","$L13",null,{}]}],["$","section","nosotros",{"id":"nosotros","className":"py-12 md:py-16 lg:py-20 border-t border-ui-border/50","aria-label":"$undefined","aria-labelledby":"origin-title","role":"$undefined","data-testid":"origin-section","children":["$","$L14",null,{}]}],null,null,null,null,null,null,null,["$","section","contact",{"id":"contact","className":"py-12 md:py-16 lg:py-20 bg-bg-2","aria-label":"$undefined","aria-labelledby":"$undefined","role":"$undefined","data-testid":"contact-section","children":["$","$L15",null,{}]}]],null,["$","$L16",null,{"children":["$L17",["$","$L18",null,{"promise":"$@19"}]]}]]}]
+5:["$","$1","h",{"children":[null,[["$","$L1a",null,{"children":"$L1b"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1c",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1d",null,{"fallback":null,"children":"$L1e"}]}]}]]}]
+1b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+17:null
+1f:I[68505,[],"IconMark"]
+19:{"metadata":[["$","title","0",{"children":"Yaguaretech · Software a medida para PyMEs del NEA"}],["$","meta","1",{"name":"description","content":"Software a medida para PyMEs que hoy trabajan con planillas y WhatsApp. Nacimos en Misiones; trabajamos en Argentina y Paraguay. Primera consulta gratis."}],["$","meta","2",{"name":"author","content":"Yaguaretech"}],["$","meta","3",{"name":"keywords","content":"software a medida,sistemas para pymes,desarrollo de software,desarrollo web,aplicaciones móviles,sistema de turnos,control de stock,gestión de cobranzas,atención por WhatsApp,trazabilidad,Misiones,Posadas,NEA,Paraguay,Yaguaretech"}],["$","meta","4",{"name":"creator","content":"Yaguaretech"}],["$","meta","5",{"name":"publisher","content":"Yaguaretech"}],["$","meta","6",{"name":"robots","content":"noindex, nofollow"}],["$","link","7",{"rel":"canonical","href":"https://yaguaretech.net/"}],["$","meta","8",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","9",{"property":"og:title","content":"Yaguaretech · Software a medida para PyMEs del NEA"}],["$","meta","10",{"property":"og:description","content":"Software a medida para PyMEs que hoy trabajan con planillas y WhatsApp. Nacimos en Misiones; trabajamos en Argentina y Paraguay. Primera consulta gratis."}],["$","meta","11",{"property":"og:url","content":"https://yaguaretech.net/"}],["$","meta","12",{"property":"og:site_name","content":"Yaguaretech"}],["$","meta","13",{"property":"og:locale","content":"es_AR"}],["$","meta","14",{"property":"og:image","content":"https://yaguaretech.net/images/og-image.jpg"}],["$","meta","15",{"property":"og:image:width","content":"1200"}],["$","meta","16",{"property":"og:image:height","content":"630"}],["$","meta","17",{"property":"og:image:alt","content":"Yaguaretech: tecnología con raíz en el NEA, impacto global."}],["$","meta","18",{"property":"og:locale:alternate","content":"en_US"}],["$","meta","19",{"property":"og:type","content":"website"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"Yaguaretech · Software a medida para PyMEs del NEA"}],["$","meta","22",{"name":"twitter:description","content":"Software a medida para PyMEs que hoy trabajan con planillas y WhatsApp. Nacimos en Misiones; trabajamos en Argentina y Paraguay. Primera consulta gratis."}],["$","meta","23",{"name":"twitter:image","content":"https://yaguaretech.net/images/og-image.jpg"}],["$","link","24",{"rel":"icon","href":"/landing-testing/favicon.ico","type":"image/x-icon","sizes":"16x16"}],["$","link","25",{"rel":"icon","href":"/landing-testing/icon.png?4b5155293a2f8c6a","type":"image/png","sizes":"317x346"}],["$","$L1f","26",{}]],"error":null,"digest":"$undefined"}
+1e:"$19:metadata"
